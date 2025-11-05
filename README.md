@@ -4,10 +4,10 @@
 
 
 ## Linguagens e Tecnologias:
-[![My Skills](https://skillicons.dev/icons?i=js,react,html,css,mysql,mongodb,java,git,github)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=js,ts,html,css,vite,react,mysql,mongodb,java)](https://skillicons.dev)
 
 ## Skills:
-[![My Skills](https://skillicons.dev/icons?i=figma,vscode)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=figma,vscode,git,github)](https://skillicons.dev)
 
 
 
