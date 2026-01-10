@@ -1,6 +1,6 @@
 # Hello world!!
 
-#### Desenvolvedora Full Stack. Crio soluções que fazem a diferença. Meu interesse pela comunicação digital me levou a unir o desenvolvimento com a comunicação, compreendendo sua essência além de programar.
+#### Desenvolvedora em formação com foco em dados e BI. Transformo informações em soluções que geram valor e apoiam decisões.
 
 
 ## Linguagens e Tecnologias:
