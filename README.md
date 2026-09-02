@@ -1,6 +1,6 @@
 # Hello world!!
 
-#### Desenvolvedora em formação com foco em dados e BI. Transformo informações em soluções que geram valor e apoiam decisões.
+#### Desenvolvedora de Software em formação, com experiência em Java, APIs, React e SQL. Apaixonada por tecnologia e por transformar ideias em soluções, estou sempre buscando aprender, construir e evoluir.
 
 
 ## Linguagens e Tecnologias:
