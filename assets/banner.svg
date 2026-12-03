@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="Isabela Potokhotski - IA Aplicada, Dados e Full Stack">
+  <rect width="1200" height="260" rx="12" fill="#0f172a"/>
+  <rect x="72" y="70" width="4" height="120" fill="#38bdf8"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="104" y="114" font-size="46" font-weight="600" fill="#f8fafc">Isabela Potokhotski</text>
+    <text x="104" y="152" font-size="22" fill="#cbd5e1">IA Aplicada · Dados · Full Stack</text>
+    <text x="104" y="184" font-size="17" fill="#94a3b8">Brasília, DF</text>
+  </g>
+</svg>
