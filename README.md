@@ -9,20 +9,17 @@ e construo as interfaces que juntam tudo isso.<br />
 Procuro minha próxima oportunidade como júnior.
 
 <a href="https://isabela-potokhotski.vercel.app"><img src="https://img.shields.io/badge/portf%C3%B3lio-80709F?style=flat-square&logo=vercel&logoColor=white" height="24" alt="Portfólio" /></a>
-<a href="https://www.linkedin.com/in/isabela-potokhotski"><img src="https://img.shields.io/badge/linkedin-51466B?style=flat-square" height="24" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/isabela-potokhotski-5a2b51213"><img src="https://img.shields.io/badge/linkedin-51466B?style=flat-square" height="24" alt="LinkedIn" /></a>
 
 <br clear="right" />
 
-### <img src="assets/pata.svg" width="20" alt="" />&nbsp; Sobre
+### <img src="assets/patinha.svg" width="28" alt="" />&nbsp; Sobre
 
 Me formei em Análise e Desenvolvimento de Sistemas e hoje faço a residência em IA do Instituto Eldorado com a UnB. Antes passei por BI no Ministério dos Transportes e por desenvolvimento web na Empresa Júnior da UNICEPLAC.
 
 ### <img src="assets/disquete.svg" width="20" alt="" />&nbsp; Tecnologias
 
-**IA** &nbsp; agentes, RAG, Gemini, Ollama, Twilio<br />
-**Dados** &nbsp; SQL, Power BI, Power Query, PostgreSQL, MySQL, Supabase<br />
-**Código** &nbsp; Python, Django, Java, Spring Boot, JavaScript, TypeScript, React<br />
-**No dia a dia** &nbsp; Git, GitHub, Docker, Figma, Vercel
+<img src="assets/tecnologias.svg" width="100%" alt="Tecnologias: Python, Java, Spring Boot, Django, FastAPI, Node.js, Express, JavaScript, TypeScript, HTML, CSS, React, Vite, Tailwind CSS, PostgreSQL, MySQL, MongoDB, Supabase, Git, GitHub, GitHub Actions, Docker, Linux, VS Code, Figma, Vercel, Agentes de IA, RAG, pgvector, Gemini, Claude, Ollama, BERTimbau, Twilio, APIs REST, Pydantic, pytest, SQL, Power BI, Power Query, DAX, Excel, Power Apps, SharePoint." />
 
 ### <img src="assets/cafe.svg" width="20" alt="" />&nbsp; Experiência
 
@@ -44,4 +41,6 @@ React e APIs REST. Foi onde fiz o Rosa IA, um chatbot no WhatsApp com Gemini e T
   <img src="https://streak-stats.demolab.com?user=IsabelaA99&locale=pt_BR&hide_border=true&background=00000000&stroke=51466B&ring=C0B1DC&fire=C0B1DC&currStreakNum=F2ECE6&sideNums=F2ECE6&currStreakLabel=C0B1DC&sideLabels=C0B1DC&dates=8F86A3" width="520" alt="Total de contribuições e sequência no GitHub" />
 </p>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=IsabelaA99&hide_border=true&bg_color=00000000&color=C0B1DC&title_color=C0B1DC&line=80709F&point=F2ECE6&area=true&area_color=80709F&height=260&custom_title=Contribui%C3%A7%C3%B5es%20recentes" width="100%" alt="Gráfico de contribuições recentes no GitHub" />
+<!--GRAFICO-->
+<img src="assets/contribuicoes.svg" width="100%" alt="Gráfico de contribuições dos últimos 30 dias" />
+<!--/GRAFICO-->
