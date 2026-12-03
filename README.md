@@ -1,6 +1,6 @@
 <img src="assets/gato.png" align="right" width="210" alt="Gatinho roxo em pixel art" />
 
-# Oi, eu sou a Isabela
+# Oi, eu sou a Isabela!
 
 **IA aplicada, dados e full stack** · Brasília, DF
 
