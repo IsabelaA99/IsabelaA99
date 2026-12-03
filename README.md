@@ -1,47 +1,13 @@
-<img src="assets/gato.png" align="right" width="210" alt="Gatinho roxo em pixel art" />
+<div align="center">
 
-# Oi, eu sou a Isabela
-
-**IA aplicada, dados e full stack** · Brasília, DF
-
-Desenvolvo agentes com LLM, trabalho com dados<br />
-e construo as interfaces que juntam tudo isso.<br />
-Procuro minha próxima oportunidade como júnior.
+<img src="assets/v2-topo.svg" width="100%" alt="Isabela. IA aplicada, dados e full stack. Brasília, DF. Desenvolvo agentes com LLM, trabalho com dados e construo as interfaces que juntam tudo isso. Procuro minha próxima oportunidade como júnior. Formação: Análise e Desenvolvimento de Sistemas, UNICEPLAC; Residência em IA, Instituto Eldorado e UnB. Experiência: Residente em IA; Estagiária de BI e Análise de Dados no Ministério dos Transportes; Desenvolvedora Full Stack na Empresa Júnior da UNICEPLAC. Tecnologias: Python, Java, Spring Boot, Django, FastAPI, Node.js, Express, JavaScript, TypeScript, HTML, CSS, React, Vite, Tailwind CSS, PostgreSQL, MySQL, MongoDB, Supabase, Git, GitHub, GitHub Actions, Docker, Linux, VS Code, Figma, Vercel, Agentes de IA, RAG, pgvector, Gemini, Claude, Ollama, BERTimbau, Twilio, APIs REST, Pydantic, pytest, SQL, Power BI, Power Query, DAX, Excel, Power Apps, SharePoint." />
 
 <a href="https://isabela-potokhotski.vercel.app"><img src="https://img.shields.io/badge/portf%C3%B3lio-80709F?style=flat-square&logo=vercel&logoColor=white" height="24" alt="Portfólio" /></a>
-<a href="https://www.linkedin.com/in/isabela-potokhotski"><img src="https://img.shields.io/badge/linkedin-51466B?style=flat-square" height="24" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/isabela-potokhotski-5a2b51213"><img src="https://img.shields.io/badge/linkedin-51466B?style=flat-square" height="24" alt="LinkedIn" /></a>
 
-<br clear="right" />
+<img src="https://streak-stats.demolab.com?user=IsabelaA99&locale=pt_BR&hide_border=true&background=17102F&stroke=5B3A7A&ring=E8407F&fire=E8407F&currStreakNum=F2ECE6&sideNums=F2ECE6&currStreakLabel=FF9CC8&sideLabels=FFD1E8&dates=B9C0FF" width="520" alt="Total de contribuições e sequência no GitHub" />
 
-### <img src="assets/pata.svg" width="20" alt="" />&nbsp; Sobre
+<!--GRAFICO-->
+<!--/GRAFICO-->
 
-Me formei em Análise e Desenvolvimento de Sistemas e hoje faço a residência em IA do Instituto Eldorado com a UnB. Antes passei por BI no Ministério dos Transportes e por desenvolvimento web na Empresa Júnior da UNICEPLAC.
-
-### <img src="assets/disquete.svg" width="20" alt="" />&nbsp; Tecnologias
-
-**IA** &nbsp; agentes, RAG, Gemini, Ollama, Twilio<br />
-**Dados** &nbsp; SQL, Power BI, Power Query, PostgreSQL, MySQL, Supabase<br />
-**Código** &nbsp; Python, Django, Java, Spring Boot, JavaScript, TypeScript, React<br />
-**No dia a dia** &nbsp; Git, GitHub, Docker, Figma, Vercel
-
-### <img src="assets/cafe.svg" width="20" alt="" />&nbsp; Experiência
-
-**Residente em IA** · Instituto Eldorado e UnB<br />
-<sub>set/2026 – abr/2027</sub><br />
-Agente Planejador do BSBora e análise de dados para o Apura, em Python.
-
-**Estagiária de BI e Análise de Dados** · Ministério dos Transportes<br />
-<sub>set/2025 – set/2026</sub><br />
-Power BI, Power Query e SQL, além de validação de dados e revisão de código Java.
-
-**Desenvolvedora Full Stack** · Empresa Júnior da UNICEPLAC<br />
-<sub>mar/2025 – dez/2025</sub><br />
-React e APIs REST. Foi onde fiz o Rosa IA, um chatbot no WhatsApp com Gemini e Twilio.
-
-### <img src="assets/estrela.svg" width="20" alt="" />&nbsp; GitHub
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=IsabelaA99&locale=pt_BR&hide_border=true&background=00000000&stroke=51466B&ring=C0B1DC&fire=C0B1DC&currStreakNum=F2ECE6&sideNums=F2ECE6&currStreakLabel=C0B1DC&sideLabels=C0B1DC&dates=8F86A3" width="520" alt="Total de contribuições e sequência no GitHub" />
-</p>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=IsabelaA99&hide_border=true&bg_color=00000000&color=C0B1DC&title_color=C0B1DC&line=80709F&point=F2ECE6&area=true&area_color=80709F&height=260&custom_title=Contribui%C3%A7%C3%B5es%20recentes" width="100%" alt="Gráfico de contribuições recentes no GitHub" />
+</div>
