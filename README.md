@@ -1,33 +1,47 @@
-<img src="assets/sobre.svg" width="100%" alt="Isabela Potokhotski: IA aplicada, dados e full stack. Desenvolvedora júnior em Brasília, residente em IA, aberta a vagas." />
+<img src="assets/gato.png" align="right" width="210" alt="Gatinho roxo em pixel art" />
+
+# Oi, eu sou a Isabela
+
+**IA aplicada, dados e full stack** · Brasília, DF
+
+Desenvolvo agentes com LLM, trabalho com dados<br />
+e construo as interfaces que juntam tudo isso.<br />
+Procuro minha próxima oportunidade como júnior.
+
+<a href="https://isabela-potokhotski.vercel.app"><img src="https://img.shields.io/badge/portf%C3%B3lio-80709F?style=flat-square&logo=vercel&logoColor=white" height="24" alt="Portfólio" /></a>
+<a href="https://www.linkedin.com/in/isabela-potokhotski"><img src="https://img.shields.io/badge/linkedin-51466B?style=flat-square" height="24" alt="LinkedIn" /></a>
+
+<br clear="right" />
+
+### <img src="assets/pata.svg" width="20" alt="" />&nbsp; Sobre
+
+Me formei em Análise e Desenvolvimento de Sistemas e hoje faço a residência em IA do Instituto Eldorado com a UnB. Antes passei por BI no Ministério dos Transportes e por desenvolvimento web na Empresa Júnior da UNICEPLAC.
+
+### <img src="assets/disquete.svg" width="20" alt="" />&nbsp; Tecnologias
+
+**IA** &nbsp; agentes, RAG, Gemini, Ollama, Twilio<br />
+**Dados** &nbsp; SQL, Power BI, Power Query, PostgreSQL, MySQL, Supabase<br />
+**Código** &nbsp; Python, Django, Java, Spring Boot, JavaScript, TypeScript, React<br />
+**No dia a dia** &nbsp; Git, GitHub, Docker, Figma, Vercel
+
+### <img src="assets/cafe.svg" width="20" alt="" />&nbsp; Experiência
+
+**Residente em IA** · Instituto Eldorado e UnB<br />
+<sub>set/2026 – abr/2027</sub><br />
+Agente Planejador do BSBora e análise de dados para o Apura, em Python.
+
+**Estagiária de BI e Análise de Dados** · Ministério dos Transportes<br />
+<sub>set/2025 – set/2026</sub><br />
+Power BI, Power Query e SQL, além de validação de dados e revisão de código Java.
+
+**Desenvolvedora Full Stack** · Empresa Júnior da UNICEPLAC<br />
+<sub>mar/2025 – dez/2025</sub><br />
+React e APIs REST. Foi onde fiz o Rosa IA, um chatbot no WhatsApp com Gemini e Twilio.
+
+### <img src="assets/estrela.svg" width="20" alt="" />&nbsp; GitHub
 
 <p align="center">
-  <a href="https://isabela-potokhotski.vercel.app"><img src="https://img.shields.io/badge/PORTF%C3%93LIO-6D46C9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio" /></a>
-  <a href="https://www.linkedin.com/in/isabela-potokhotski"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <img src="https://streak-stats.demolab.com?user=IsabelaA99&locale=pt_BR&hide_border=true&background=00000000&stroke=51466B&ring=C0B1DC&fire=C0B1DC&currStreakNum=F2ECE6&sideNums=F2ECE6&currStreakLabel=C0B1DC&sideLabels=C0B1DC&dates=8F86A3" width="520" alt="Total de contribuições e sequência no GitHub" />
 </p>
 
-## Tecnologias
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,django,java,spring,js,ts,html,css,react,vite,tailwind,supabase,postgres,mysql,docker,git,github,figma,vercel&perline=10" alt="Python, Django, Java, Spring, JavaScript, TypeScript, HTML, CSS, React, Vite, Tailwind, Supabase, PostgreSQL, MySQL, Docker, Git, GitHub, Figma, Vercel" />
-</p>
-<p align="center">
-  <img src="https://img.shields.io/badge/POWER_BI-B8860B?style=for-the-badge" alt="POWER BI" />
-  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge" alt="SQL" />
-  <img src="https://img.shields.io/badge/GEMINI-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="GEMINI" />
-  <img src="https://img.shields.io/badge/OLLAMA-27272A?style=for-the-badge&logo=ollama&logoColor=white" alt="OLLAMA" />
-  <img src="https://img.shields.io/badge/TWILIO-F22F46?style=for-the-badge" alt="TWILIO" />
-</p>
-
-<img src="assets/experiencia.svg" width="100%" alt="Experiência: Residência em IA (Eldorado e UnB); estágio em BI no Ministério dos Transportes; desenvolvedora full stack na Empresa Júnior da UNICEPLAC." />
-
-## GitHub Analytics
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=IsabelaA99&locale=pt_BR&background=000000&border=27233F&ring=8B5CF6&fire=A78BFA&currStreakLabel=A78BFA&sideNums=FFFFFF&currStreakNum=FFFFFF&sideLabels=A1A1AA&dates=71717A&stroke=27233F" height="165" alt="Contribuições e sequência no GitHub" />
-</p>
-
-## Gráfico de contribuições
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=IsabelaA99&bg_color=000000&color=A78BFA&line=8B5CF6&point=FFFFFF&area=true&hide_border=true&height=300" width="100%" alt="Gráfico de contribuições no GitHub" />
-</p>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=IsabelaA99&hide_border=true&bg_color=00000000&color=C0B1DC&title_color=C0B1DC&line=80709F&point=F2ECE6&area=true&area_color=80709F&height=260&custom_title=Contribui%C3%A7%C3%B5es%20recentes" width="100%" alt="Gráfico de contribuições recentes no GitHub" />
