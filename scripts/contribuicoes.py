@@ -61,14 +61,6 @@ def desenhar(dias, fundo, texto, linha, ponto, grade):
     return "".join(s)
 
 
-if __name__ == "__main__":
-    dias = buscar()
-    for arquivo, cores in TEMAS.items():
-        with open(arquivo, "w", encoding="utf-8") as f:
-            f.write(desenhar(dias, *cores))
-    inserir_no_readme()
-
-
 def inserir_no_readme(caminho="README.md"):
     """Só mostra o gráfico no README depois que ele existe com dados reais."""
     with open(caminho, encoding="utf-8") as f:
@@ -79,3 +71,11 @@ def inserir_no_readme(caminho="README.md"):
     novo = re.sub(r"<!--GRAFICO-->.*?<!--/GRAFICO-->", lambda _: bloco, texto, flags=re.S)
     with open(caminho, "w", encoding="utf-8") as f:
         f.write(novo)
+
+
+if __name__ == "__main__":
+    dias = buscar()
+    for arquivo, cores in TEMAS.items():
+        with open(arquivo, "w", encoding="utf-8") as f:
+            f.write(desenhar(dias, *cores))
+    inserir_no_readme()
