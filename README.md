@@ -8,6 +8,7 @@
 <img src="https://streak-stats.demolab.com?user=IsabelaA99&locale=pt_BR&hide_border=true&background=17102F&stroke=5B3A7A&ring=E8407F&fire=E8407F&currStreakNum=F2ECE6&sideNums=F2ECE6&currStreakLabel=FF9CC8&sideLabels=FFD1E8&dates=B9C0FF" width="520" alt="Total de contribuições e sequência no GitHub" />
 
 <!--GRAFICO-->
+<img src="assets/contribuicoes-neon.svg" width="100%" alt="Gráfico de contribuições dos últimos 30 dias" />
 <!--/GRAFICO-->
 
 </div>
