@@ -10,6 +10,8 @@ Procuro minha próxima oportunidade como júnior.
 
 <a href="https://isabela-potokhotski.vercel.app"><img src="https://img.shields.io/badge/portf%C3%B3lio-80709F?style=flat-square&logo=vercel&logoColor=white" height="24" alt="Portfólio" /></a>
 <a href="https://www.linkedin.com/in/isabela-potokhotski-5a2b51213"><img src="https://img.shields.io/badge/linkedin-51466B?style=flat-square" height="24" alt="LinkedIn" /></a>
+<a href="mailto:isabelaa.franca1@gmail.com"><img src="https://img.shields.io/badge/e--mail-6B568C?style=flat-square&logo=gmail&logoColor=white" height="24" alt="E-mail" /></a>
+<a href="https://discord.com/users/894385948207493152"><img src="https://img.shields.io/badge/discord-3F3654?style=flat-square&logo=discord&logoColor=white" height="24" alt="Discord" /></a>
 
 <br clear="right" />
 
