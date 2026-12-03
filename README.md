@@ -42,4 +42,5 @@ React e APIs REST. Foi onde fiz o Rosa IA, um chatbot no WhatsApp com Gemini e T
 </p>
 
 <!--GRAFICO-->
+<img src="assets/contribuicoes.svg" width="100%" alt="Gráfico de contribuições dos últimos 30 dias" />
 <!--/GRAFICO-->
