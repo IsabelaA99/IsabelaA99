@@ -13,7 +13,7 @@ Procuro minha próxima oportunidade como júnior.
 
 <br clear="right" />
 
-### <img src="assets/patinha.svg" width="28" alt="" />&nbsp; Sobre
+### <img src="assets/pata.svg" width="20" alt="" />&nbsp; Sobre
 
 Me formei em Análise e Desenvolvimento de Sistemas e hoje faço a residência em IA do Instituto Eldorado com a UnB. Antes passei por BI no Ministério dos Transportes e por desenvolvimento web na Empresa Júnior da UNICEPLAC.
 
